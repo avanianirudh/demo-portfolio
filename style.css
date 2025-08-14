@@ -1,0 +1,271 @@
+* {
+  margin: 0%;
+  /* font-family: "Libre Baskerville", serif;
+    font-family: "Fjalla One", sans-serif;
+    font-family: "Anton", sans-serif;
+    font-family: "Smooch Sans", sans-serif; */
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+#container {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  margin: 0%;
+}
+#logo {
+  width: 80px;
+  height: 80px;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 80px;
+  position: sticky;
+  top: 0%;
+  z-index: 100;
+}
+/* ul{
+    display: flex;
+    gap: 10px; 
+    list-style: none;   can be used to place links in nav as designed
+    margin-right: 10px; 
+} */
+.list-items {
+  list-style: none;
+  display: inline;
+  margin: 0px 20px;
+}
+.links {
+  text-decoration: none;
+  color: black;
+  font-weight: 700;
+}
+.links:hover {
+  color: brown;
+  text-decoration: underline;
+}
+.home {
+  margin: 13% 0% 0% 8%;
+}
+#username {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+.home-content{
+  margin-top: 0;
+}
+#lname {
+  color: orange;
+  font-size: 50px;
+}
+#user-details {
+  line-height: 1.5;
+  font-family: "Libre Baskerville", serif;
+}
+#download {
+  text-decoration: none;
+  background-color: black;
+  color: white;
+  border-radius: 10px;
+  display: inline-block;
+  padding: 10px;
+  margin-top: 30px;
+}
+.home-img {
+  width: 45%;
+  height: 75%;
+  position: absolute;
+  right: 30px;
+  bottom: 0px;
+  margin-top: 40px;
+  padding-top: 40px;
+}
+.group1 {
+  position: absolute;
+  height: 100%;
+  bottom: 0%;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: all 0.8s ease-in-out;
+}
+#girl {
+  z-index: 1;
+}
+.home-img:hover #girl {
+  left: 40%;
+}
+.home-img:hover #shape {
+  bottom: 25%;
+}
+#about {
+  margin: 20% 8% 0px 8%;
+}
+.sectionHead {
+  text-align: center;
+}
+#mainhead {
+  font-size: 30px;
+  margin: 0%;
+  margin-top: 30px;
+}
+#subhead {
+  font-size: 20px;
+  color: rgb(0, 0, 0);
+}
+#abouttext {
+  font-family: "Libre Baskerville", serif;
+}
+.aboutbody {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+  align-items: center;
+}
+#imggpt {
+  width: 250px;
+  height: auto;
+}
+.aboutcontent {
+  text-align: justify;
+  font-size: 18px;
+  font-family: "Smooch Sans", sans-serif;
+}
+.information {
+  margin-top: 25px;
+  font-size: 15px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.infobox {
+  padding-top: 7px;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+}
+.infobox > span {
+  margin-left: 1rem;
+}
+#skill {
+  margin: 8% 8% 8% 0%;
+}
+.skillimg {
+  align-content: center;
+}
+#skillimage {
+  width: 100%;
+  padding-left: 100px;
+}
+.skillcontent {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  align-items: center;
+  margin-top: 20px;
+  margin-left: 10%;
+}
+.bars {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0px;
+  position: relative;
+}
+.barhead,
+.barpercent {
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+.basebar {
+  background-color: black;
+  height: 0.5rem;
+  width: 100%;
+  border-radius: 10px;
+  position: absolute;
+  bottom: 0%;
+}
+.htmlbar {
+  background-color: orange;
+  width: 92%;
+}
+.cssbar {
+  background-color: orange;
+  width: 89%;
+}
+.jsbar {
+  background-color: orange;
+  width: 83%;
+}
+.reactbar {
+  background-color: orange;
+  width: 87%;
+}
+.iconss {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 3%;
+}
+.icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  margin: 0% 7px;
+}
+.icon:hover {
+  background-image: linear-gradient(
+    to bottom right,
+    rgb(0, 255, 0),
+    rgb(150, 14, 212)
+  );
+}
+.fa-brands {
+  color: black;
+  font-size: 30px;
+}
+.icon:hover .fa-brands {
+  color: rgb(255, 217, 1);
+  animation: rotate 5s infinite;
+}
+footer {
+  margin: 0%;
+}
+.uparr {
+  float: right;
+}
+#cc {
+  text-align: center;
+  font-weight: 550;
+}
+::-webkit-scrollbar{
+  width: 10px;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb{
+  background-color: orange;
+  border-radius: 10px;
+  }
+
+@keyframes rotate {
+  20% {
+    transform: rotate(20deg);
+  }
+  40% {
+    transform: rotate(-20deg);
+  }
+  60% {
+    transform: rotate(20deg);
+  }
+  80% {
+    transform: rotate(-20deg);
+  }
+  100% {
+    transform: rotate(20deg);
+  }
+}

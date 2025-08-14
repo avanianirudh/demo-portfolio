@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="font awesome" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Fjalla+One&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Smooch+Sans:wght@100..900&display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://kit.fontawesome.com/d60100e92f.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- <nav>
+        <img id="logo" src="./images/logo.jpeg" alt="logo">
+            <ul>
+                <li class="list-items">
+                    <a class="links" href="#container">Home</a> 
+                </li>
+                <li class="list-items">
+                    <a class="links" href="#about">About</a>
+                </li>
+                <li class="list-items">
+                    <a class="links" href="#skill">Skills</a>
+                </li>
+                <li class="list-items">
+                    <a class="links" href="">Contact</a>
+                </li>
+            </ul>
+        </nav> -->
+    <div id="container">    
+        <nav>
+        <img id="logo" src="./images/logo.jpeg" alt="logo">
+            <ul>
+                <li class="list-items">
+                    <a class="links" href="#container">Home</a> 
+                </li>
+                <li class="list-items">
+                    <a class="links" href="#about">About</a>
+                </li>
+                <li class="list-items">
+                    <a class="links" href="#skill">Skills</a>
+                </li>
+                <li class="list-items">
+                    <a class="links" href="">Contact</a>
+                </li>
+            </ul>
+        </nav>    
+        <section id="mainhome" class="home">
+            <div class="home-content">
+                <h1 class="animate__animated animate__wobble" id="username">I am Dani <span id="lname">Steele</span></h1>
+                <p id="user-details">This is my official portfolio website to describe all <br>
+                    Details and work experience in Web Development</p>
+                <a id="download" href="./daniresume.pdf" download>Download CV</a>
+            </div>
+            <div class="home-img">
+                <img id="shape" class="group1" src="./images/shape.jpeg" alt="">
+                <img id="girl" class="group1" src="./images/girl.png" alt="">
+            </div>
+        </section>
+    </div>
+    <!-- about -->
+    <div id="about">
+        <div class="sectionHead">
+            <h2 id="mainhead">About</h2>
+            <span id="subhead">Introduction</span>
+        </div>
+        <div class="aboutbody">
+            <div data-aos="flip-down" class="aboutimg"><img id="imggpt" src="./images/about me.jpeg" alt=""></div>
+            <div class="aboutcontent">
+                <p id="abouttext">Hi, I’m Dani Steele, a web designer who loves creating clean, user-friendly websites.
+                    I specialize in HTML, CSS, JavaScript, and React—bringing ideas to life with responsive and visually
+                    engaging designs. I’m passionate about both aesthetics and usability, always aiming to build
+                    experiences that work beautifully across all devices.</p>
+                <div class="information">
+                    <div class="infobox">
+                        <i class="fa-regular fa-user"></i>
+                        <span>Dani Steele<span>
+                    </div>
+                    <div class="infobox">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>9633033039</span>
+                    </div>
+                    <div class="infobox">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>dani.steele@gmail.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- skills -->
+    <section id="skill">
+        <div class="sectionHead">
+            <h2 id="mainhead">Skills</h2>
+            <span id="subhead">My Skills</span>
+        </div>
+        <div class="skillcontent">
+            <div class="progressbar">
+                <!-- HTML progress bar -->
+                <div class="bars">
+                    <h3 class="barhead">HTML</h3>
+                    <span class="barpercent">92%</span>
+                    <div class="basebar"></div>
+                    <div class="htmlbar basebar"></div>
+                </div>
+                <!-- CSS progress bar -->
+                <div class="bars">
+                    <h3 class="barhead">CSS</h3>
+                    <span class="barpercent">89%</span>
+                    <div class="basebar"></div>
+                    <div class="cssbar basebar"></div>
+                </div>
+                <!-- JS progress bar -->
+                <div class="bars">
+                    <h3 class="barhead">JavaScript</h3>
+                    <span class="barpercent">83%</span>
+                    <div class="basebar"></div>
+                    <div class="jsbar basebar"></div>
+                </div>
+                <!-- REACT progress bar -->
+                <div class="bars">
+                    <h3 class="barhead">REACT</h3>
+                    <span class="barpercent">87%</span>
+                    <div class="basebar"></div>
+                    <div class="reactbar basebar"></div>
+                </div>
+            </div>
+            <div data-aos="zoom-in-left" class="skillimg"><img id="skillimage" src="./images/skill.jpeg" alt=""></div>
+        </div>
+    </section>
+    <!-- contact -->
+    <section id="contact">
+        <div class="sectionHead">
+            <h2 id="mainhead">Contacts</h2>
+            <span id="subhead">My Contacts</span>
+            <div class="iconss">
+                <!-- inkedin -->
+                <div class="icon">
+                    <a href="#" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+                <div class="icon">
+                    <a href="#" target="_blank"><i class="fa-brands fa-github"></i></a>
+                </div>
+                <div class="icon">
+                    <a href="#" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+                <div class="icon">
+                    <a href="#" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+    </section>
+    <!-- footer -->
+     <footer>
+        <p id="cc">&copy;my portfolio website-july 2025, All rights reserved to me &reg;dani steele</p>
+        <div class="icon uparr">
+            <a href="#container"><i class="fa-solid fa-angle-up brands" ></i></a>
+        </div>
+        
+     </footer>
+
+</body>
+<script>
+  AOS.init();
+</script>
+</html>
